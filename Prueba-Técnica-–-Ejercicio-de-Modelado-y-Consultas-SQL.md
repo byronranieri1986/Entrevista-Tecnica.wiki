@@ -6,19 +6,20 @@ ________________________________________
 El modelo representa un flujo básico de ventas y está compuesto por las siguientes entidades:
 
 * **Customers**: Información básica de clientes.
-
 * **Products**: Catálogo de productos, incluyendo precio, stock y categoría.
-
 * **Orders**: Encabezado de pedidos, asociados a clientes y con un tipo de orden.
-
 * **OrderLines**: Detalle de productos por pedido, incluyendo cantidades y precios unitarios.
 
 ________________________________________
 Relaciones principales:
 * Un cliente puede tener múltiples pedidos.
+
 * Un pedido puede tener múltiples líneas.
+
 * Cada línea corresponde a un producto del catálogo.
+
 * Los pedidos pueden ser de tipo **ECOMMERCE ** o **RETAIL**, con comportamientos distintos a nivel de volumen y cantidades.
+
 Los scripts ya contienen:
 * Datos de ejemplo consistentes.
 * Reglas de negocio implícitas (por ejemplo, diferencias entre pedidos ECOMMERCE y RETAIL).
