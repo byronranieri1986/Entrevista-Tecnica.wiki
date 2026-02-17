@@ -4,10 +4,15 @@ El objetivo de este ejercicio no es únicamente validar conocimiento sintáctico
 ________________________________________
 **Contexto del modelo**
 El modelo representa un flujo básico de ventas y está compuesto por las siguientes entidades:
+
 * **Customers**: Información básica de clientes.
+
 * **Products**: Catálogo de productos, incluyendo precio, stock y categoría.
+
 * **Orders**: Encabezado de pedidos, asociados a clientes y con un tipo de orden.
+
 * **OrderLines**: Detalle de productos por pedido, incluyendo cantidades y precios unitarios.
+
 ________________________________________
 Relaciones principales:
 * Un cliente puede tener múltiples pedidos.
@@ -31,7 +36,6 @@ Algunos ejemplos de consultas posibles (solo como referencia, no obligatorias):
 3.	Reporte de productos más vendidos en un rango de fechas.
 4.	Comparación de comportamiento entre pedidos ECOMMERCE y RETAIL.
 5.	Análisis de ventas por categoría de producto.
-6.	
 El candidato es libre de proponer cualquier otra consulta que considere relevante.
 ________________________________________
 **Parte 2 – Preguntas hipotéticas y discusión**
