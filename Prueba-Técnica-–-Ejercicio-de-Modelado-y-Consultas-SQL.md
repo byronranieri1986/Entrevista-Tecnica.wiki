@@ -8,6 +8,7 @@ El modelo representa un flujo básico de ventas y está compuesto por las siguie
 •	**Products**: Catálogo de productos, incluyendo precio, stock y categoría.
 •	**Orders**: Encabezado de pedidos, asociados a clientes y con un tipo de orden.
 •	**OrderLines**: Detalle de productos por pedido, incluyendo cantidades y precios unitarios.
+________________________________________
 Relaciones principales:
 •	Un cliente puede tener múltiples pedidos.
 •	Un pedido puede tener múltiples líneas.
@@ -24,7 +25,6 @@ Para cada consulta, se espera que explique brevemente:
 •	Qué problema intenta resolver.
 •	Por qué considera que es una consulta relevante en un contexto real.
 •	Qué información aporta al negocio o a la operación.
-•	
 Algunos ejemplos de consultas posibles (solo como referencia, no obligatorias):
 1.	Consulta de pedidos por cliente con el total monetario de cada pedido.
 2.	Detección de discrepancias entre las cantidades ordenadas y el stock disponible de productos.
