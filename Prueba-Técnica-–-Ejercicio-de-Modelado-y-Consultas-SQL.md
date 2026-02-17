@@ -13,11 +13,8 @@ El modelo representa un flujo básico de ventas y está compuesto por las siguie
 ________________________________________
 Relaciones principales:
 * Un cliente puede tener múltiples pedidos.
-
 * Un pedido puede tener múltiples líneas.
-
 * Cada línea corresponde a un producto del catálogo.
-
 * Los pedidos pueden ser de tipo **ECOMMERCE ** o **RETAIL**, con comportamientos distintos a nivel de volumen y cantidades.
 
 Los scripts ya contienen:
@@ -53,6 +50,6 @@ Algunos ejemplos de temas que pueden discutirse:
 * No se espera una solución única ni respuestas cerradas; se valorará especialmente la **claridad en la explicación, el criterio técnico y la capacidad de análisis**.
 ________________________________________
 Alcance y expectativas
-•	No se espera código perfecto ni optimizado al extremo.
-•	Se valora más la **claridad, el criterio técnico y la capacidad de explicar decisiones**.
-•	El ejercicio está diseñado para ser abordado y discutido en una entrevista de aproximadamente 30 minutos.
+* No se espera código perfecto ni optimizado al extremo.
+* Se valora más la **claridad, el criterio técnico y la capacidad de explicar decisiones**.
+* El ejercicio está diseñado para ser abordado y discutido en una entrevista de aproximadamente 30 minutos.
