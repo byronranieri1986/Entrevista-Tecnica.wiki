@@ -15,7 +15,7 @@ Relaciones principales:
 * Un cliente puede tener múltiples pedidos.
 * Un pedido puede tener múltiples líneas.
 * Cada línea corresponde a un producto del catálogo.
-* Los pedidos pueden ser de tipo **ECOMMERCE ** o **RETAIL**, con comportamientos distintos a nivel de volumen y cantidades.
+* Los pedidos pueden ser de tipo ECOMMERCE o RETAIL, con comportamientos distintos a nivel de volumen y cantidades.
 
 Los scripts ya contienen:
 * Datos de ejemplo consistentes.
