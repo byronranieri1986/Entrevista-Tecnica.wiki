@@ -1,5 +1,5 @@
 
-As part of the evaluation process, the candidate is asked to work with **two database scripts attached at the end of this message** (one in SQL Server and one in MySQL), which represent a **simplified model of an e-commerce workflow**.
+As part of the evaluation process, the candidate is asked to work with any of the **two database scripts attached at the end of this message** (one in SQL Server and one in MySQL), which represent a **simplified model of an e-commerce workflow**.
 
 The objective of this exercise is not only to validate SQL syntax knowledge, but also to e**valuate the candidate’s reasoning**, their ability to understand a domain, analyze data, design useful queries, and discuss potential improvements or real-world scenarios.
 ________________________________________
