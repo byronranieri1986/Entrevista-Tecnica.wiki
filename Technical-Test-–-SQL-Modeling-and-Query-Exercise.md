@@ -68,6 +68,3 @@ ________________________________________
 * Perfect or highly optimized code is not expected.
 * Greater value is placed on **clarity, technical judgment, and the ability to explain decisions**.
 * The exercise is designed to be completed and discussed within an approximately 30-minute interview.
-[S2G-Interview.DB.Scripts.V2.sql](https://github.com/user-attachments/files/25608361/S2G-Interview.DB.Scripts.V2.sql)
-[S2G-Interview.DB.Scripts.V2.-.MySQL.sql](https://github.com/user-attachments/files/25608362/S2G-Interview.DB.Scripts.V2.-.MySQL.sql)
-
