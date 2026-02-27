@@ -1,5 +1,5 @@
 
-Como parte del proceso de evaluación, se le solicita al candidato trabajar sobre ****dos scripts de base de datos adjuntos al pie de este mensaje**** (uno en SQL Server y otro en MySQL), que representan un **modelo simplificado de un flujo de comercio electrónico**.
+Como parte del proceso de evaluación, se le solicita al candidato trabajar sobre uno de los dos ****scripts de base de datos adjuntos al pie de este mensaje**** (uno en SQL Server y otro en MySQL), que representan un **modelo simplificado de un flujo de comercio electrónico**.
 El objetivo de este ejercicio no es únicamente validar conocimiento sintáctico de SQL, sino **evaluar el razonamiento del candidato**, su capacidad para entender un dominio, analizar datos, diseñar consultas útiles y discutir posibles mejoras o escenarios reales.
 ________________________________________
 **Contexto del modelo**
